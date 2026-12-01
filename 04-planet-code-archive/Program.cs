@@ -8,7 +8,7 @@ Console.WriteLine($"Elements in planetCodes: {planetCodes.Length}");
 Console.WriteLine($"First Element in planetCodes: {planetCodes[0]}");
 Console.WriteLine($"Last Element in planetCodes: {planetCodes[4]}");
 
-for (int i = 0; i <= planetCodes.Length - 1; i++)
+foreach (string planetCode in planetCodes)
 {
     if (planetCodes.Contains("KAPPA-9"))
     {
