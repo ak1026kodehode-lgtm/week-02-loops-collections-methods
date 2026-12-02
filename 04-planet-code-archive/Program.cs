@@ -8,9 +8,9 @@ Console.WriteLine($"Elements in planetCodes: {planetCodes.Length}");
 Console.WriteLine($"First Element in planetCodes: {planetCodes[0]}");
 Console.WriteLine($"Last Element in planetCodes: {planetCodes[^1]}");
 
-foreach (string planetCode in planetCodes)
+for (int i = 0; i < planetCodes.Length; i++)
 {
-    if (planetCode == "KAPPA-9")
+    if (planetCodes[i] == "KAPPA-9")
     {
         found = true;
     }
